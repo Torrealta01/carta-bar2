@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carta del Bar</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #2c3e50, #4b2c20);
+        color: #fff;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    header {
+        text-align: center;
+        padding: 30px 0;
+    }
+
+    header h1 {
+        font-size: 3em;
+        margin: 0;
+        color: #f39c12;
+        letter-spacing: 2px;
+    }
+
+    header p {
+        color: #ddd;
+        font-style: italic;
+    }
+
+    .section {
+        margin: 30px 0;
+        background: rgba(0,0,0,0.3);
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    }
+
+    .section h2 {
+        border-bottom: 2px solid #f39c12;
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+        color: #f1c40f;
+    }
+
+    .item {
+        display: flex;
+        justify-content: space-between;
+        margin: 10px 0;
+        border-bottom: 1px dashed #aaa;
+        padding-bottom: 5px;
+    }
+
+    .item span {
+        color: #f39c12;
+    }
+
+    footer {
+        text-align: center;
+        margin-top: 40px;
+        color: #bbb;
+        font-size: 0.9em;
+    }
+
+    /* efecto hover */
+    .item:hover {
+        background: rgba(255,255,255,0.05);
+        border-radius: 5px;
+        padding: 5px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🍻 NOMBRE DEL BAR</h1>
+        <p>Tu frase o slogan aquí</p>
+    </header>
+
+    <div class="section">
+        <h2>🍔 Tapas</h2>
+
+        <div class="item">
+            <div>Nombre de tapa</div>
+            <span>0,00€</span>
+        </div>
+
+        <div class="item">
+            <div>Otra tapa</div>
+            <span>0,00€</span>
+        </div>
+
+    </div>
+
+    <div class="section">
+        <h2>🍺 Bebidas</h2>
+
+        <div class="item">
+            <div>Cerveza</div>
+            <span>0,00€</span>
+        </div>
+
+        <div class="item">
+            <div>Refresco</div>
+            <span>0,00€</span>
+        </div>
+
+    </div>
+
+    <div class="section">
+        <h2>🍰 Postres</h2>
+
+        <div class="item">
+            <div>Tarta casera</div>
+            <span>0,00€</span>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>📍 Dirección del bar</p>
+        <p>📞 Teléfono</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
